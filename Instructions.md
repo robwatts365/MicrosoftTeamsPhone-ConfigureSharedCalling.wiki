@@ -20,3 +20,5 @@ Once you have all required PowerShell modules installed, you may move on to the 
 ## 2. Configuration
 Run the Configure-SharedCalling PowerShell script - [2-Configure-SharedCalling.ps1](https://github.com/robwatts365/MicrosoftTeamsPhone-ConfigureSharedCalling/blob/main/2-Configure-SharedCalling.ps1)  
 
+test
+
