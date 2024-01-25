@@ -1,4 +1,3 @@
-# Configure Shared Calling for Microsoft Teams Phone
 
 | Author | Rob Watts ([@robwatts365](https://github.com/robwatts365)) |
 | --- | --- |
