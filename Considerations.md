@@ -1,4 +1,4 @@
-# Before you begin there are a few things to consider:
+Before you begin there are a few things to consider:
 1. How many shared telephone numbers will be required (i.e. one for the entire organization or by country or by location?).
 2. Consider emergency calling specific to your country and/or location.
 3. Consider how you will be assigning the Teams policy configuration to the users.  Either using the global configuration (tenant-wide to all users) or user assigned policy configuration.  This guide has been written assuming per-user assigned policies.
